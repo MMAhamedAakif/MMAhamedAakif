@@ -7,14 +7,17 @@
 <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDA3ZXc0ZDZwY3g4emMzZTJwZDF1ZTZ6ZnhmOG40dWNwOWc3bWNqYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" alt="Flutter" width="400" align='right'>
 
 ## 💻 About Me
-- 🎓 Undergraduate at **University of Sri Jayewardenepura**  
-- 📚 Reading for **BSc (Hons) in Information and Communication Technology (BICT)**
- - 👨‍💻 My portfolio- [https://ahamedaakif.vercel.app/](https://aakifportfolio.vercel.app/)
-- 📄 Know about my experiences [in/mmahamedaakif/](https://www.linkedin.com/in/mmahamedaakif/)
-- 🔭 Currently working on **Web & Mobile Development**  
-- 🌱 Learning **AI, Flutter, MEAN/MERN Stack, Firebase, and Cloud Technologies**  
-- 👯 Open to collaborating on **AI-driven applications, full-stack projects, and open-source contributions**  
-- ⚡ Fun fact: I believe *every bug is just a hidden feature* 😅  
+
+- 🎓 Undergraduate at **University of Sri Jayewardenepura**
+- 📚 Reading for **BSc (Hons) in Information and Communication Technology (BICT)**, specializing in Network Technology.
+- 🌐 Portfolio: [aakif.live](https://aakif.live)
+- 💼 LinkedIn: [mmahamedaakif](https://www.linkedin.com/in/mmahamedaakif/)
+- 🔐 Interested in **Cybersecurity, Network Security, and SOC Operations**.
+- 🛡️ Hands-on experience with **Wazuh, Kali Linux, Ubuntu, Wireshark, and Nmap**.
+- 🌱 Currently developing skills in **SIEM, Threat Detection, Incident Response, IAM, and Network Security**.
+- 🚀 Working on cybersecurity labs, network security projects, and practical security solutions.
+- 🤝 Open to collaborating on **Cybersecurity, Networking, and Open-Source Projects**.
+- ⚡ Fun fact: I believe *every vulnerability is an opportunity to make a system more secure!* 🔍
 
 ---
 
